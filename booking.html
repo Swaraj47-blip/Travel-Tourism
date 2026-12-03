@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Your Tour</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+
+    body{
+      margin:0;
+      font-family: Arial, sans-serif;
+      background:#f5f5f5;
+    }
+
+    header{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:15px 40px;
+      background:#0d6efd;
+      color:white;
+    }
+
+    .logo span{
+      color:yellow;
+    }
+
+    nav ul{
+      list-style:none;
+      display:flex;
+      gap:20px;
+    }
+
+    nav ul li a{
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+    }
+
+    .booking-section{
+      width:90%;
+      max-width:500px;
+      margin:40px auto;
+      background:white;
+      padding:30px;
+      border-radius:10px;
+      box-shadow:0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .booking-form{
+      display:flex;
+      flex-direction:column;
+    }
+
+    .booking-form label{
+      margin-top:15px;
+      font-weight:bold;
+    }
+
+    .booking-form input,
+    .booking-form select{
+      padding:10px;
+      margin-top:5px;
+      border:1px solid #ccc;
+      border-radius:5px;
+    }
+
+    .btn{
+      margin-top:20px;
+      padding:12px;
+      background:#0d6efd;
+      color:white;
+      border:none;
+      border-radius:5px;
+      font-size:16px;
+      cursor:pointer;
+    }
+
+    .btn:hover{
+      background:#084298;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1 class="logo">Travel & <span>Tourism</span></h1>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="booking.html">Booking</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="booking-section">
+
+  <h2 style="text-align:center;">Book Your Tour</h2>
+
+  <form action="booking.php" method="POST" class="booking-form" autocomplete="off">
+
+    <label>Full Name:</label>
+    <input type="text" name="name" required>
+
+    <label>Email:</label>
+    <input type="email" name="email" required>
+
+    <label>Phone:</label>
+    <input 
+      type="tel" 
+      name="phone"
+      pattern="[0-9]{10}"
+      placeholder="Enter 10 digit number"
+      required>
+
+    <label>Destination:</label>
+
+    <select name="destination" required>
+
+      <option value="">Select Destination</option>
+
+      <option value="Goa Beach">Goa Beach</option>
+      <option value="Kerala Tour">Kerala Tour</option>
+      <option value="Leh Ladakh">Leh Ladakh</option>
+      <option value="Rajasthan">Rajasthan Tour</option>
+      <option value="Kashmir">Kashmir</option>
+      <option value="Agra Fort">Agra Fort</option>
+      <option value="Manali">Manali</option>
+      <option value="Kedarnath">Kedarnath</option>
+      <option value="Shimla">Shimla</option>
+
+    </select>
+
+    <label>Travel Date:</label>
+
+    <input 
+      type="date"
+      name="date"
+      id="travelDate"
+      required>
+
+    <label>Number of People:</label>
+
+    <input 
+      type="number"
+      name="persons"
+      min="1"
+      max="20"
+      required>
+
+    <button type="submit" class="btn">
+      Submit Booking
+    </button>
+
+  </form>
+
+</section>
+
+<script>
+
+  // Disable old dates
+
+  document.getElementById("travelDate").min =
+  new Date().toISOString().split("T")[0];
+
+</script>
+
+</body>
+</html>

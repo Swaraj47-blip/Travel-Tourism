@@ -1,0 +1,284 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  color: #333;
+  background-color: #f9f9f9;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  background: #0077b6;
+  color: #fff;
+}
+
+.logo span {
+  color: #ffd60a;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav ul li a:hover {
+  color: #ffd60a;
+}
+/* Center Section */
+.hero {
+  background: url('image/Hawa Mahal.jpeg') center/cover repeat;
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  position: relative;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-content h2 {
+  font-size: 3em;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 1.2em;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background: #ffd60a;
+  color: #000;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ffc300;
+}
+
+/* Destinations */
+.destinations {
+  padding: 60px;
+  text-align: center;
+}
+
+.destinations h2 {
+  font-size: 2.2em;
+  margin-bottom: 30px;
+  color: #0077b6;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 280px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 250px; /* you can adjust this */
+  object-fit: cover; /* keeps image shape without stretching */
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+
+.card h3 {
+  margin: 15px 0 5px;
+}
+
+.card p {
+  padding: 0 15px 20px;
+  font-size: 0.95em;
+}
+
+/* Footer */
+footer {
+  background: #0077b6;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 30px;
+}
+.booking-form input[type="password"] {
+  letter-spacing: 3px;
+}
+.booking-form input[type="submit"] {
+  background-color: #0077b6;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+/* Booking interface */
+.booking-form {
+  max-width: 500px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.booking-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form button {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1em;
+}
+
+.booking-form button {
+  background-color: #0077b6;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.booking-form button:hover {
+  background-color: #005f8a;
+}
+/* Smooth Transition */
+
+*{
+  transition: 0.3s;
+}
+
+/* Card Hover Effect */
+
+.card:hover{
+  transform: translateY(-8px) scale(1.03);
+}
+
+/* Image Zoom */
+
+.card img:hover{
+  transform: scale(1.05);
+}
+
+/* Hero Button */
+
+.hero .btn{
+  display:inline-block;
+  margin-top:10px;
+}
+
+/* Responsive Design */
+
+@media(max-width:768px){
+
+  header{
+    flex-direction:column;
+    gap:15px;
+    padding:20px;
+  }
+
+  nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+  }
+
+  .hero h2{
+    font-size:2em;
+  }
+
+  .hero p{
+    font-size:1em;
+  }
+
+  .destinations{
+    padding:30px 15px;
+  }
+
+  .booking-form{
+    width:90%;
+  }
+
+}
+.hero{
+  background:url('image/Hawa Mahal.jpeg') no-repeat;
+  background-size:cover;
+  background-position:center;
+  height:90vh;
+}
+.card:hover{
+  transform:scale(1.05);
+  transition:0.3s;
+}
+/* Contact Section */
+
+.contact{
+
+  background:#0077b6;
+  color:white;
+  text-align:center;
+  padding:40px 20px;
+}
+
+.contact h2{
+
+  margin-bottom:20px;
+  color:#ffd60a;
+}
+
+.contact p{
+
+  margin:10px 0;
+  font-size:1.1em;
+}
